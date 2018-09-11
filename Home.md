@@ -1,6 +1,4 @@
 This package drastically simplifies the process of authenticating to a user's cloud storage account uploading files.
-
-What this does:
  
  - Handles OAuth flow to authorize a cloud storage account
  - Serializes and handles storing/loading of connection details
